@@ -1,0 +1,51 @@
+{
+  "board.arff": {
+    "bytes": 29762,
+    "sha256": "09cb4ceb7d410dc7663a5ae8a4d9da6d82270468bdfa5d73a4161204cbb90133",
+    "status": 200,
+    "url": "https://openml.org/data/v1/download/50/tic-tac-toe.arff",
+    "utc": "2026-12-28T07:35:22+00:00"
+  },
+  "dataset.json": {
+    "bytes": 2122,
+    "sha256": "e33feb80589dfe136df4126d2cac0feff2de799f7fe5298f66c217088bf48806",
+    "status": 200,
+    "url": "https://openml.org/api/v1/json/data/50",
+    "utc": "2026-12-28T07:35:15+00:00"
+  },
+  "features.json": {
+    "bytes": 1957,
+    "sha256": "d9569e494b6ff7aeaf605d7a56dbab5e832104f62d44966318072e34fb0fb629",
+    "status": 200,
+    "url": "https://openml.org/api/v1/json/data/features/50",
+    "utc": "2026-12-28T07:35:17+00:00"
+  },
+  "folds.arff": {
+    "bytes": 132202,
+    "sha256": "e1661d4e98982a7525964fab33485f75d059bc0800756a56812b091215630413",
+    "status": 200,
+    "url": "https://openml.org/api_splits/get/49/Task_49_splits.arff",
+    "utc": "2026-12-28T07:35:25+00:00"
+  },
+  "task.json": {
+    "bytes": 1207,
+    "sha256": "99b32041d21fa26db898c7125898c35eb4809dc24824046e2dc044c052eac9c8",
+    "status": 200,
+    "url": "https://openml.org/api/v1/json/task/49",
+    "utc": "2026-12-28T07:35:12+00:00"
+  },
+  "uci.json": {
+    "bytes": 3259,
+    "sha256": "342e5886d1a075287a8d070f49de98382e849897f94764beca94558d32b48f06",
+    "status": 200,
+    "url": "https://archive.ics.uci.edu/api/dataset?id=101",
+    "utc": "2026-12-28T07:35:27+00:00"
+  },
+  "uci.zip": {
+    "bytes": 4867,
+    "sha256": "c615fcd01bc23ab99daa36bbc30d897d53f7d3e151257880cada888c5451a586",
+    "status": 200,
+    "url": "https://archive.ics.uci.edu/static/public/101/tic+tac+toe+endgame.zip",
+    "utc": "2026-12-28T07:35:26+00:00"
+  }
+}

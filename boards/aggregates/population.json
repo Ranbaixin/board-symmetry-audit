@@ -1,0 +1,114 @@
+[
+  {
+    "boards": 120,
+    "histories": 1440,
+    "histories_per_board": 12,
+    "mass": {
+      "boards": "60/479",
+      "histories": "5/886",
+      "orbits": "7/46",
+      "uniform_moves": "2/21"
+    },
+    "move_permutations": 34560,
+    "orbits": 21,
+    "ply": 5,
+    "positive": 1,
+    "possible_last_cells": 3
+  },
+  {
+    "boards": 148,
+    "histories": 5328,
+    "histories_per_board": 36,
+    "mass": {
+      "boards": "74/479",
+      "histories": "37/1772",
+      "orbits": "7/46",
+      "uniform_moves": "37/420"
+    },
+    "move_permutations": 31968,
+    "orbits": 21,
+    "ply": 6,
+    "positive": 0,
+    "possible_last_cells": 3
+  },
+  {
+    "boards": 444,
+    "histories": 47952,
+    "histories_per_board": 108,
+    "mass": {
+      "boards": "222/479",
+      "histories": "333/1772",
+      "orbits": "29/69",
+      "uniform_moves": "37/140"
+    },
+    "move_permutations": 95904,
+    "orbits": 58,
+    "ply": 7,
+    "positive": 1,
+    "possible_last_cells": 3
+  },
+  {
+    "boards": 168,
+    "histories": 72576,
+    "histories_per_board": 432,
+    "mass": {
+      "boards": "84/479",
+      "histories": "126/443",
+      "orbits": "1/6",
+      "uniform_moves": "1/5"
+    },
+    "move_permutations": 72576,
+    "orbits": 23,
+    "ply": 8,
+    "positive": 0,
+    "possible_last_cells": 3
+  },
+  {
+    "boards": 16,
+    "histories": 46080,
+    "histories_per_board": 2880,
+    "mass": {
+      "boards": "8/479",
+      "histories": "80/443",
+      "orbits": "1/46",
+      "uniform_moves": "8/63"
+    },
+    "move_permutations": 46080,
+    "orbits": 3,
+    "ply": 9,
+    "positive": 0,
+    "possible_last_cells": 5
+  },
+  {
+    "boards": 22,
+    "histories": 12672,
+    "histories_per_board": 576,
+    "mass": {
+      "boards": "11/479",
+      "histories": "22/443",
+      "orbits": "1/23",
+      "uniform_moves": "11/315"
+    },
+    "move_permutations": 12672,
+    "orbits": 6,
+    "ply": 9,
+    "positive": 1,
+    "possible_last_cells": 1
+  },
+  {
+    "boards": 40,
+    "histories": 69120,
+    "histories_per_board": 1728,
+    "mass": {
+      "boards": "20/479",
+      "histories": "120/443",
+      "orbits": "1/23",
+      "uniform_moves": "4/21"
+    },
+    "move_permutations": 69120,
+    "orbits": 6,
+    "ply": 9,
+    "positive": 1,
+    "possible_last_cells": 3
+  }
+]

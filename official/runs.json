@@ -1,0 +1,298 @@
+[
+  {
+    "author": "Ran Baixin",
+    "checks": {
+      "predictive_accuracy": {
+        "available_folds": 10,
+        "consistent_with": [
+          "pooled",
+          "weighted_mean_of_folds"
+        ],
+        "mean_of_folds": 0.9833004385964912,
+        "pooled": 0.9832985386221295,
+        "score": 0.9832985386221295,
+        "weighted_mean_of_folds": 0.9832985386221295
+      }
+    },
+    "dataset": 50,
+    "evaluated": true,
+    "flow_id": 126647,
+    "key": "occupancy",
+    "links": {
+      "description": "https://openml.org/data/download/22128443/description.xml",
+      "predictions": "https://openml.org/data/download/22128444/predictions.arff",
+      "run": "https://www.openml.org/api/v1/json/run/10596379",
+      "score": "https://www.openml.org/api/v1/json/evaluation/list/function/predictive_accuracy/run/10596379"
+    },
+    "metric": "predictive_accuracy",
+    "n": 958,
+    "pooled": {
+      "accuracy": 0.9832985386221295,
+      "brier": 0.013569144080540501,
+      "correct": 942,
+      "n": 958
+    },
+    "run_id": 10596379,
+    "run_url": "https://www.openml.org/r/10596379",
+    "selected": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "setup_id": 8306824,
+    "sha256": {
+      "description": "a6f1fd33634655b83b5c264c8d50e9d66b9c6abb9626c228cadbb2d725b0b66f",
+      "predictions": "87823803103ef489c2f3794f0677f77572a405ee04d38c6695be2bf6c052049b"
+    },
+    "tag": "board",
+    "task": 49,
+    "upload_time": "2026-12-28 10:49:45",
+    "uploader_id": 60176,
+    "value": 0.9832985386221295
+  },
+  {
+    "author": "Ran Baixin",
+    "checks": {
+      "predictive_accuracy": {
+        "available_folds": 10,
+        "consistent_with": [
+          "pooled",
+          "weighted_mean_of_folds"
+        ],
+        "mean_of_folds": 0.6826644736842106,
+        "pooled": 0.6826722338204593,
+        "score": 0.6826722338204593,
+        "weighted_mean_of_folds": 0.6826722338204593
+      }
+    },
+    "dataset": 50,
+    "evaluated": true,
+    "flow_id": 126647,
+    "key": "marks",
+    "links": {
+      "description": "https://openml.org/data/download/22128449/description.xml",
+      "predictions": "https://openml.org/data/download/22128450/predictions.arff",
+      "run": "https://www.openml.org/api/v1/json/run/10596382",
+      "score": "https://www.openml.org/api/v1/json/evaluation/list/function/predictive_accuracy/run/10596382"
+    },
+    "metric": "predictive_accuracy",
+    "n": 958,
+    "pooled": {
+      "accuracy": 0.6826722338204593,
+      "brier": 0.21060336964865878,
+      "correct": 654,
+      "n": 958
+    },
+    "run_id": 10596382,
+    "run_url": "https://www.openml.org/r/10596382",
+    "selected": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "setup_id": 8306827,
+    "sha256": {
+      "description": "2a0bad6596c787a2abea0dc5acff129fc59b7fe717685c068ecc406b8c3071e1",
+      "predictions": "e8995c7091315dc2f1425cf97d4e540ab3d39228e0ed7704cd416baf779b65c3"
+    },
+    "tag": "board",
+    "task": 49,
+    "upload_time": "2026-12-28 10:52:42",
+    "uploader_id": 60176,
+    "value": 0.6826722338204593
+  },
+  {
+    "author": "Ran Baixin",
+    "checks": {
+      "predictive_accuracy": {
+        "available_folds": 10,
+        "consistent_with": [
+          "pooled",
+          "weighted_mean_of_folds"
+        ],
+        "mean_of_folds": 0.8162719298245614,
+        "pooled": 0.8162839248434238,
+        "score": 0.8162839248434238,
+        "weighted_mean_of_folds": 0.8162839248434238
+      }
+    },
+    "dataset": 50,
+    "evaluated": true,
+    "flow_id": 126651,
+    "key": "marks_regions",
+    "links": {
+      "description": "https://openml.org/data/download/22128455/description.xml",
+      "predictions": "https://openml.org/data/download/22128456/predictions.arff",
+      "run": "https://www.openml.org/api/v1/json/run/10596385",
+      "score": "https://www.openml.org/api/v1/json/evaluation/list/function/predictive_accuracy/run/10596385"
+    },
+    "metric": "predictive_accuracy",
+    "n": 958,
+    "pooled": {
+      "accuracy": 0.8162839248434238,
+      "brier": 0.13460484204066273,
+      "correct": 782,
+      "n": 958
+    },
+    "run_id": 10596385,
+    "run_url": "https://www.openml.org/r/10596385",
+    "selected": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "setup_id": 8306830,
+    "sha256": {
+      "description": "4ac4f07831c4f311d62363d6fdb5739899eedba4ebba686d32a0bd6aed8f93cb",
+      "predictions": "7e0857d732f4e138f45e458172f084e5542aba5efc10ddfca24dbade7f12af9d"
+    },
+    "tag": "board",
+    "task": 49,
+    "upload_time": "2026-12-28 10:55:09",
+    "uploader_id": 60176,
+    "value": 0.8162839248434238
+  },
+  {
+    "author": "Ran Baixin",
+    "checks": {
+      "predictive_accuracy": {
+        "available_folds": 10,
+        "consistent_with": [
+          "pooled",
+          "weighted_mean_of_folds"
+        ],
+        "mean_of_folds": 0.9833004385964912,
+        "pooled": 0.9832985386221295,
+        "score": 0.9832985386221295,
+        "weighted_mean_of_folds": 0.9832985386221295
+      }
+    },
+    "dataset": 50,
+    "evaluated": true,
+    "flow_id": 126654,
+    "key": "regions",
+    "links": {
+      "description": "https://openml.org/data/download/22128457/description.xml",
+      "predictions": "https://openml.org/data/download/22128458/predictions.arff",
+      "run": "https://www.openml.org/api/v1/json/run/10596386",
+      "score": "https://www.openml.org/api/v1/json/evaluation/list/function/predictive_accuracy/run/10596386"
+    },
+    "metric": "predictive_accuracy",
+    "n": 958,
+    "pooled": {
+      "accuracy": 0.9832985386221295,
+      "brier": 0.012703911463461481,
+      "correct": 942,
+      "n": 958
+    },
+    "run_id": 10596386,
+    "run_url": "https://www.openml.org/r/10596386",
+    "selected": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "setup_id": 8306831,
+    "sha256": {
+      "description": "2f27690d39be354ff72c2d5e3ef1c40b07f58c6bfe83d7e2714f0e34da57fd6f",
+      "predictions": "aac20229e880577405868d3b41261af69d0362d14965eed7d1a339daddbe1c05"
+    },
+    "tag": "board",
+    "task": 49,
+    "upload_time": "2026-12-28 10:56:00",
+    "uploader_id": 60176,
+    "value": 0.9832985386221295
+  },
+  {
+    "author": "Ran Baixin",
+    "checks": {
+      "predictive_accuracy": {
+        "available_folds": 10,
+        "consistent_with": [
+          "pooled",
+          "mean_of_folds",
+          "weighted_mean_of_folds"
+        ],
+        "mean_of_folds": 1.0,
+        "pooled": 1.0,
+        "score": 1.0,
+        "weighted_mean_of_folds": 1.0
+      }
+    },
+    "dataset": 50,
+    "evaluated": true,
+    "flow_id": 126656,
+    "key": "orbit",
+    "links": {
+      "description": "https://openml.org/data/download/22128459/description.xml",
+      "predictions": "https://openml.org/data/download/22128460/predictions.arff",
+      "run": "https://www.openml.org/api/v1/json/run/10596387",
+      "score": "https://www.openml.org/api/v1/json/evaluation/list/function/predictive_accuracy/run/10596387"
+    },
+    "metric": "predictive_accuracy",
+    "n": 958,
+    "pooled": {
+      "accuracy": 1.0,
+      "brier": 0.0,
+      "correct": 958,
+      "n": 958
+    },
+    "run_id": 10596387,
+    "run_url": "https://www.openml.org/r/10596387",
+    "selected": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "setup_id": 8306832,
+    "sha256": {
+      "description": "518ff9c601000ac766c302ddaccbf78327cf48a312b7e6f4c00631a070f2d521",
+      "predictions": "81983cfb3c71eaf59d9da755a2dfc56ca1edbad878dca92714c3d4725e38337c"
+    },
+    "tag": "board",
+    "task": 49,
+    "upload_time": "2026-12-28 10:57:04",
+    "uploader_id": 60176,
+    "value": 1.0
+  }
+]

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying technical report and include the source revision."
+type: software
+title: "Perfect scores and unequal dependence on symmetry in a finite classification benchmark"
+version: 1.0.0
+date-released: 2026-12-28
+authors:
+  - family-names: Ran
+    given-names: Baixin
+repository-code: "https://github.com/Ranbaixin/board-symmetry-audit"
+license: Apache-2.0
+preferred-citation:
+  type: report
+  title: "Perfect scores and unequal dependence on symmetry in a finite classification benchmark"
+  authors:
+    - family-names: Ran
+      given-names: Baixin
+  doi: 10.5281/zenodo.25714589
+  year: 2026

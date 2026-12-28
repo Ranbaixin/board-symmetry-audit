@@ -1,0 +1,293 @@
+[
+  {
+    "errors": 332,
+    "groups": 958,
+    "indices": [
+      0
+    ],
+    "laws": {
+      "boards": {
+        "error": "166/479",
+        "fallback": "1"
+      },
+      "histories": {
+        "error": "861/1772",
+        "fallback": "1"
+      },
+      "orbits": {
+        "error": "47/138",
+        "fallback": "1"
+      },
+      "uniform_moves": {
+        "error": "523/1260",
+        "fallback": "1"
+      }
+    },
+    "order": 1,
+    "unsupported": 958
+  },
+  {
+    "errors": 28,
+    "groups": 488,
+    "indices": [
+      0,
+      2
+    ],
+    "laws": {
+      "boards": {
+        "error": "14/479",
+        "fallback": "50/479"
+      },
+      "histories": {
+        "error": "51/1772",
+        "fallback": "809/10632"
+      },
+      "orbits": {
+        "error": "5/184",
+        "fallback": "19/138"
+      },
+      "uniform_moves": {
+        "error": "11/420",
+        "fallback": "229/2520"
+      }
+    },
+    "order": 2,
+    "unsupported": 100
+  },
+  {
+    "errors": 34,
+    "groups": 497,
+    "indices": [
+      0,
+      4
+    ],
+    "laws": {
+      "boards": {
+        "error": "17/479",
+        "fallback": "55/479"
+      },
+      "histories": {
+        "error": "81/1772",
+        "fallback": "124/1329"
+      },
+      "orbits": {
+        "error": "25/552",
+        "fallback": "7/46"
+      },
+      "uniform_moves": {
+        "error": "53/1260",
+        "fallback": "89/840"
+      }
+    },
+    "order": 2,
+    "unsupported": 110
+  },
+  {
+    "errors": 52,
+    "groups": 497,
+    "indices": [
+      0,
+      5
+    ],
+    "laws": {
+      "boards": {
+        "error": "26/479",
+        "fallback": "64/479"
+      },
+      "histories": {
+        "error": "79/886",
+        "fallback": "755/5316"
+      },
+      "orbits": {
+        "error": "17/276",
+        "fallback": "4/23"
+      },
+      "uniform_moves": {
+        "error": "47/630",
+        "fallback": "37/252"
+      }
+    },
+    "order": 2,
+    "unsupported": 128
+  },
+  {
+    "errors": 40,
+    "groups": 492,
+    "indices": [
+      0,
+      6
+    ],
+    "laws": {
+      "boards": {
+        "error": "20/479",
+        "fallback": "58/479"
+      },
+      "histories": {
+        "error": "55/886",
+        "fallback": "439/3544"
+      },
+      "orbits": {
+        "error": "25/552",
+        "fallback": "7/46"
+      },
+      "uniform_moves": {
+        "error": "13/252",
+        "fallback": "31/252"
+      }
+    },
+    "order": 2,
+    "unsupported": 116
+  },
+  {
+    "errors": 38,
+    "groups": 492,
+    "indices": [
+      0,
+      7
+    ],
+    "laws": {
+      "boards": {
+        "error": "19/479",
+        "fallback": "71/479"
+      },
+      "histories": {
+        "error": "377/3544",
+        "fallback": "741/3544"
+      },
+      "orbits": {
+        "error": "9/184",
+        "fallback": "17/92"
+      },
+      "uniform_moves": {
+        "error": "67/840",
+        "fallback": "47/252"
+      }
+    },
+    "order": 2,
+    "unsupported": 142
+  },
+  {
+    "errors": 0,
+    "groups": 245,
+    "indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "laws": {
+      "boards": {
+        "error": "0",
+        "fallback": "1/479"
+      },
+      "histories": {
+        "error": "0",
+        "fallback": "2/443"
+      },
+      "orbits": {
+        "error": "0",
+        "fallback": "1/69"
+      },
+      "uniform_moves": {
+        "error": "0",
+        "fallback": "1/315"
+      }
+    },
+    "order": 4,
+    "unsupported": 2
+  },
+  {
+    "errors": 0,
+    "groups": 262,
+    "indices": [
+      0,
+      2,
+      4,
+      5
+    ],
+    "laws": {
+      "boards": {
+        "error": "0",
+        "fallback": "6/479"
+      },
+      "histories": {
+        "error": "0",
+        "fallback": "53/10632"
+      },
+      "orbits": {
+        "error": "0",
+        "fallback": "5/138"
+      },
+      "uniform_moves": {
+        "error": "0",
+        "fallback": "1/90"
+      }
+    },
+    "order": 4,
+    "unsupported": 12
+  },
+  {
+    "errors": 2,
+    "groups": 257,
+    "indices": [
+      0,
+      2,
+      6,
+      7
+    ],
+    "laws": {
+      "boards": {
+        "error": "1/479",
+        "fallback": "7/479"
+      },
+      "histories": {
+        "error": "3/886",
+        "fallback": "17/1329"
+      },
+      "orbits": {
+        "error": "1/276",
+        "fallback": "11/276"
+      },
+      "uniform_moves": {
+        "error": "1/420",
+        "fallback": "19/1260"
+      }
+    },
+    "order": 4,
+    "unsupported": 14
+  },
+  {
+    "errors": 0,
+    "groups": 138,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "laws": {
+      "boards": {
+        "error": "0",
+        "fallback": "1/479"
+      },
+      "histories": {
+        "error": "0",
+        "fallback": "2/443"
+      },
+      "orbits": {
+        "error": "0",
+        "fallback": "1/69"
+      },
+      "uniform_moves": {
+        "error": "0",
+        "fallback": "1/315"
+      }
+    },
+    "order": 8,
+    "unsupported": 2
+  }
+]

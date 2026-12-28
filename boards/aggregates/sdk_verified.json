@@ -1,0 +1,70 @@
+{
+  "data": 50,
+  "models": {
+    "marks": {
+      "accuracy": "327/479",
+      "brier_positive": "5010701375041908482877783761641465730551116563553710935717422288319607/23792123475522077631807796716268491049768859994096231440746744821519000",
+      "flow": "sklearn.pipeline.Pipeline(symbols=sklearn.preprocessing._encoders.OrdinalEncoder,active=sklearn.preprocessing._data.Binarizer,count=sklearn.preprocessing._function_transformer.FunctionTransformer,tabulate=sklearn.neighbors._classification.RadiusNeighborsClassifier)",
+      "flow_external_version": "openml==0.15.2,sklearn==1.8.0",
+      "max_probability_difference": 0,
+      "num_errors": 304,
+      "prediction_file_sha256": "ed927af7ff18dda6831a59280a912298ca444bb3c6866a1115b7caef12d45a4a",
+      "sdk_vs_direct_rows": 958,
+      "xml_roundtrip_rows": 958
+    },
+    "marks_regions": {
+      "accuracy": "391/479",
+      "brier_positive": "515525844797860118025920620170242886556235243826857174833390011340019381/3829920506441552194560278936081530214716746899390967295552054775862660000",
+      "flow": "sklearn.pipeline.Pipeline(symbols=sklearn.preprocessing._encoders.OrdinalEncoder,active=sklearn.preprocessing._data.Binarizer,spatial=sklearn.compose._column_transformer.ColumnTransformer(corners=sklearn.preprocessing._function_transformer.FunctionTransformer,edges=sklearn.cluster._agglomerative.FeatureAgglomeration,center=passthrough),tabulate=sklearn.neighbors._classification.RadiusNeighborsClassifier)",
+      "flow_external_version": "openml==0.15.2,sklearn==1.8.0",
+      "max_probability_difference": 0,
+      "num_errors": 176,
+      "prediction_file_sha256": "00f7edac5100ac25d17c90b0f5c1a9dd195699fc5bb449027123d1b933c1e445",
+      "sdk_vs_direct_rows": 958,
+      "xml_roundtrip_rows": 958
+    },
+    "occupancy": {
+      "accuracy": "471/479",
+      "brier_positive": "12999901111050415811959/958048719498348065478660",
+      "flow": "sklearn.pipeline.Pipeline(symbols=sklearn.preprocessing._encoders.OrdinalEncoder,active=sklearn.preprocessing._data.Binarizer,count=sklearn.preprocessing._function_transformer.FunctionTransformer,tabulate=sklearn.neighbors._classification.RadiusNeighborsClassifier)",
+      "flow_external_version": "openml==0.15.2,sklearn==1.8.0",
+      "max_probability_difference": 0,
+      "num_errors": 16,
+      "prediction_file_sha256": "67ae0552281b57fa2694818f7c949213902cb2abee5bc23db95bc281f8338cc4",
+      "sdk_vs_direct_rows": 958,
+      "xml_roundtrip_rows": 958
+    },
+    "orbit": {
+      "accuracy": "1",
+      "brier_positive": "0",
+      "flow": "sklearn.pipeline.Pipeline(symbols=sklearn.preprocessing._encoders.OrdinalEncoder,positive=sklearn.impute._base.SimpleImputer,triples=sklearn.preprocessing._polynomial.PolynomialFeatures,spatial=sklearn.compose._column_transformer.ColumnTransformer(corners=sklearn.preprocessing._function_transformer.FunctionTransformer,edges=sklearn.cluster._agglomerative.FeatureAgglomeration,center=passthrough),tabulate=sklearn.neighbors._classification.RadiusNeighborsClassifier)",
+      "flow_external_version": "openml==0.15.2,sklearn==1.8.0",
+      "max_probability_difference": 0,
+      "num_errors": 0,
+      "prediction_file_sha256": "cc0f7b1f7fb9692c90682f8395a98dfb21c462c5ecc08664e3d41b2f34e3c38d",
+      "sdk_vs_direct_rows": 958,
+      "xml_roundtrip_rows": 958
+    },
+    "regions": {
+      "accuracy": "471/479",
+      "brier_positive": "2177211259589/171381173888925",
+      "flow": "sklearn.pipeline.Pipeline(symbols=sklearn.preprocessing._encoders.OrdinalEncoder,positive=sklearn.impute._base.SimpleImputer,spatial=sklearn.compose._column_transformer.ColumnTransformer(corners=sklearn.preprocessing._function_transformer.FunctionTransformer,edges=sklearn.cluster._agglomerative.FeatureAgglomeration,center=passthrough),tabulate=sklearn.neighbors._classification.RadiusNeighborsClassifier)",
+      "flow_external_version": "openml==0.15.2,sklearn==1.8.0",
+      "max_probability_difference": 0,
+      "num_errors": 16,
+      "prediction_file_sha256": "a84b8d8ade4d4d933f5c1ff882ed27b56f3f4dc1a6bee9f419dcf55b3eccafa1",
+      "sdk_vs_direct_rows": 958,
+      "xml_roundtrip_rows": 958
+    }
+  },
+  "num_predictions": 4790,
+  "order_sha256": "585a35373f271ee1e5c5e15a1996e0bb05a08c80b435cafdde726e1203796a39",
+  "task": 49,
+  "versions": {
+    "numpy": "2.5.5",
+    "openml": "0.15.2",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.18.1"
+  }
+}
